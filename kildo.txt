@@ -1,0 +1,1062 @@
+commit 30eade2aa9294eb2f08f7f01d9f4dad2598fc14c
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-10-13 04:45:17 +0000
+Commit:     kildojanna-source <kildojanna@gmail.com>
+CommitDate: 2026-10-13 04:45:17 +0000
+
+    update
+
+diff --git a/.vscode/settings.json b/.vscode/settings.json
+new file mode 100644
+index 0000000..04ebd33
+--- /dev/null
++++ b/.vscode/settings.json
+@@ -0,0 +1,3 @@
++{
++    "editor.wordWrap": "on"
++}
+\ No newline at end of file
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+index be7e358..f6b223f 100644
+--- a/emmet-laboratory/01-basic.html
++++ b/emmet-laboratory/01-basic.html
+@@ -3,21 +3,25 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>Document</title>
++    <title>Basic Emmet Shortcuts</title>
+ </head>
+ <body>
+-    <h1></h1>
+-    <h2></h2>
+-    <h2></h2>
+-    <p></p>
+-    <p></p>
+-    <p></p>
+-    <div></div>
+-    <header></header>
+-    <nav></nav>
+-    <main></main>
+-    <footer>
++    <header>
++        <h1>My Website</h1>
++        <h2>Welcome, you are in Janna's Website</h2>
++        <h2>What to know about me:</h2>
++    </header>
+ 
+-    </footer>
++<main>
++    <div>
++        <span>
++    <p>I'm not comfortable being part of a large group of people</p>
++    <p>My energy gets drained easily, especially with new people</p>
++    <p>I like sweets a lot</p>
++        <span/>
++    </div>
++</main>
++
++        <footer>That is all I'm willing to share.</footer>
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 61d405d35174a331f36d13aa6c284e94db1b1944
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-10-13 01:42:16 +0000
+Commit:     kildojanna-source <kildojanna@gmail.com>
+CommitDate: 2026-10-13 01:42:16 +0000
+
+    updateee
+
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+index d01f779..1286734 100644
+--- a/emmet-laboratory/03-navigation.html
++++ b/emmet-laboratory/03-navigation.html
+@@ -6,6 +6,9 @@
+     <title>Document</title>
+ </head>
+ <body>
++    <header class=""site-header></header>
++    <h1>My Website</h1>
++    <p class="introduction">Welcome to my Webpage</p>
+     
+ </body>
+ </html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+index 065db5f..ed664e1 100644
+--- a/emmet-laboratory/04-form.html
++++ b/emmet-laboratory/04-form.html
+@@ -17,8 +17,14 @@
+     </ul>
+  </nav>
+  <h1>Sibling operator</h1>
+- <h2></h2>
+- <p></p>
++ <h2>Introduction</h2>
++ <p>I am learning HTML</p>
+  
++<h1>Multiplication Operator</h1>
++<li></li>
++<li></li>
++<li></li>
++<li></li>
++
+ </body>
+ </html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+index d64c7a4..86e3516 100644
+--- a/emmet-laboratory/index.html
++++ b/emmet-laboratory/index.html
+@@ -6,5 +6,20 @@
+     <title>Document</title>
+ </head>
+ <body>
++    <h1>My Web Development Journewy</h1>
++    <p>I am learning HTML, CSS, JavaScript, and web development</p>
++<header>
++    <h1>My portfolio
++        <nav>
++            <ul>
++                <li><a href=""></a></li>
++                <li><a href=""></a></li>
++                <li><a href=""></a></li>
++                <li><a href=""></a></li>
++                <li><a href=""></a></li>
++            </ul>
++        </nav>
++    </h1>
++</header>
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 56ec3f29bf78a67d685b0db4a16f5c3ca8637526
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-10-13 01:11:09 +0000
+Commit:     kildojanna-source <kildojanna@gmail.com>
+CommitDate: 2026-10-13 01:11:09 +0000
+
+    up ulit
+
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+index d01f779..065db5f 100644
+--- a/emmet-laboratory/04-form.html
++++ b/emmet-laboratory/04-form.html
+@@ -3,9 +3,22 @@
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>Document</title>
++    <title>CHild and Sibling Operator</title>
+ </head>
+ <body>
+-    
++ <h1>Child Operator</h1>
++ <nav>
++    <ul>
++        <li>Home</li>
++        <li>About</li>
++        <li>Services</li>
++        <li>Projects</li>
++        <li>Contact</li>
++    </ul>
++ </nav>
++ <h1>Sibling operator</h1>
++ <h2></h2>
++ <p></p>
++ 
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 3281d5ad0da29b8f3a298d9f99091f9f214abc68
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-10-13 01:00:51 +0000
+Commit:     kildojanna-source <kildojanna@gmail.com>
+CommitDate: 2026-10-13 01:00:51 +0000
+
+    up
+
+diff --git a/emmet - laboratory b/emmet - laboratory
+deleted file mode 100644
+index 8b13789..0000000
+--- a/emmet - laboratory	
++++ /dev/null
+@@ -1 +0,0 @@
+-
+diff --git a/emmet-laboratory/01-basic.html b/emmet-laboratory/01-basic.html
+new file mode 100644
+index 0000000..be7e358
+--- /dev/null
++++ b/emmet-laboratory/01-basic.html
+@@ -0,0 +1,23 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1></h1>
++    <h2></h2>
++    <h2></h2>
++    <p></p>
++    <p></p>
++    <p></p>
++    <div></div>
++    <header></header>
++    <nav></nav>
++    <main></main>
++    <footer>
++
++    </footer>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/02-classes-ids.html b/emmet-laboratory/02-classes-ids.html
+new file mode 100644
+index 0000000..3bd28b3
+--- /dev/null
++++ b/emmet-laboratory/02-classes-ids.html
+@@ -0,0 +1,38 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1>My Website</h1>
++    <h2>Bio:</h2>
++    <h2></h2>
++<P class="site-header">
++    Janna's Website
++</P>
++
++<div id="main-nav">
++    Navigation
++</div>
++
++<div class="content">
++    Main Content
++</div>
++
++<section id="about" class="content-section">
++    <div>
++        Section 1
++    </div>
++</section>
++
++<footer>
++    <p class="site-footer">
++        Footer
++    </p>
++</footer>
++
++<header></header>    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/03-navigation.html b/emmet-laboratory/03-navigation.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/03-navigation.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/04-form.html b/emmet-laboratory/04-form.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/emmet-laboratory/04-form.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/emmet-laboratory/index.html b/emmet-laboratory/index.html
+new file mode 100644
+index 0000000..d64c7a4
+--- /dev/null
++++ b/emmet-laboratory/index.html
+@@ -0,0 +1,10 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/html-lab/registration.html b/html-lab/registration.html
+index d01f779..baf9786 100644
+--- a/html-lab/registration.html
++++ b/html-lab/registration.html
+@@ -6,6 +6,9 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    
++   <form>
++    <label for="fullname">Full Name:</label>
++    <input type="text" id="fullname" name="fullname">
++   </form> 
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 00e93f40c54a569e4c634392d89ebc1b299b5151
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-10-08 09:27:25 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-10-08 09:27:25 +0800
+
+    Create emmet - laboratory
+
+diff --git a/emmet - laboratory b/emmet - laboratory
+new file mode 100644
+index 0000000..8b13789
+--- /dev/null
++++ b/emmet - laboratory	
+@@ -0,0 +1 @@
++
+
+commit e1c643c91363f4719cbb959b3fe7c9f987ff63ed
+Author:     kildojanna <kildojanna@gmail.com>
+AuthorDate: 2026-10-03 08:20:49 +0800
+Commit:     kildojanna <kildojanna@gmail.com>
+CommitDate: 2026-10-03 08:20:49 +0800
+
+    Sched update
+
+diff --git a/html-lab/schedule.html b/html-lab/schedule.html
+index b880fcd..d595cd1 100644
+--- a/html-lab/schedule.html
++++ b/html-lab/schedule.html
+@@ -6,56 +6,72 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    <table>
++    <table border="1" style="width: 100%; border-collapse: collapse;">
++        <tr>
++            <td colspan="6" style="text-align: center;">Class Schedule</td>
++        </tr>
+         <tr>
+             <th>Day</th>
+             <th>Time</th>
+-            <th>Subject</th>
++            <th>Subject Code</th>
+             <th>Room</th>
+             <th>Instructor</th>
+         </tr>
+         <tr>
+-            <td>Monday</td>
+-            <td>9:00 AM - 10:00 AM</td>
+-            <td>Math</td>
+-            <td>101</td>
+-            <td>Mr. Smith</td>
++            <td>M-W</td>
++            <td>2:10-3:30 Pm</td>
++            <td>PathFit4</td>
++            <td>Gym</td>
++            <td>Sir Eric</td>
+         </tr>
+         <tr>
+-            <td>Tuesday</td>
+-            <td>11:00 AM - 12:00 PM</td>
+-            <td>Science</td>
+-            <td>205</td>
+-            <td>Dr. Johnson</td>
++            <td rowspan="7">T-TH-S</td>
++            <td>7:30-8:50 Am</td>
++            <td>CIT14 Lec</td>
++            <td>FLD</td>
++            <td>Sir Prim</td>
+         </tr>
++
+         <tr>
+-            <td>Wednesday</td>
+-            <td>2:00 PM - 3:00 PM</td>
+-            <td>History</td>
+-            <td>301</td>
+-            <td>Ms. Davis</td>
++            <td>8:50-10:10 Am</td>
++            <td>CIT14 Lab</td>
++            <td>M307</td>
++            <td>Sir Prim</td>
+         </tr>
++
+         <tr>
+-            <td>Thursday</td>
+-            <td>1:00 PM - 2:00 PM</td>
+-            <td>English</td>
+-            <td>102</td>
+-            <td>Mr. Brown</td>
++            <td>10:10-11:30 Am</td>
++            <td>CIT1</td>
++            <td>S311</td>
++            <td>Ma'am Ortiz</td>
+         </tr>
++
+         <tr>
+-            <td>Friday</td>
+-            <td>10:00 AM - 11:00 AM</td>
+-            <td>Art</td>
+-            <td>203</td>
+-            <td>Ms. Wilson</td>
++            <td>11:30-12:50 Pm</td>
++            <td colspan="4" style="text-align: center;">Lunch Break</td>
+         </tr>
++
+         <tr>
+-            <td>Saturday</td>
+-            <td>3:00 PM - 4:00 PM</td>
+-            <td>Physical Education</td>
+-            <td>Gym</td>
+-            <td>Coach Lee</td>
++            <td>12:50-2:10 Pm</td>
++            <td>CIT5</td>
++            <td>U705</td>
++            <td>Sir Walter</td>
++        </tr>
++
++        <tr>
++            <td>2:10-3:30 Pm</td>
++            <td>CC5 Lab</td>
++            <td>M304</td>
++            <td>Sir Jess</td>
++        </tr>
++
++                <tr>
++            <td>3:30-4:50 Pm</td>
++            <td>CC5 Lec</td>
++            <td>U805</td>
++            <td>Sir Joshua</td>
+         </tr>
++
+          <td colspan="6" style="text-align: center;">No classes on Sunday</td>
+          <td rowspan="6" style="text-align: center;"></td>
+     </table>
+
+commit 03dc839544119577cca8236602af58415728d2ab
+Author:     kildojanna <kildojanna@gmail.com>
+AuthorDate: 2026-09-29 22:28:30 +0800
+Commit:     kildojanna <kildojanna@gmail.com>
+CommitDate: 2026-09-29 22:28:30 +0800
+
+    update schedule
+
+diff --git a/.vscode/launch.json b/.vscode/launch.json
+deleted file mode 100644
+index 2ba986f..0000000
+--- a/.vscode/launch.json
++++ /dev/null
+@@ -1,15 +0,0 @@
+-{
+-    // Use IntelliSense to learn about possible attributes.
+-    // Hover to view descriptions of existing attributes.
+-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+-    "version": "0.2.0",
+-    "configurations": [
+-        {
+-            "type": "chrome",
+-            "request": "launch",
+-            "name": "Launch Chrome against localhost",
+-            "url": "http://localhost:8080",
+-            "webRoot": "${workspaceFolder}"
+-        }
+-    ]
+-}
+\ No newline at end of file
+diff --git a/html-lab/images.html b/html-lab/images.html
+index aa695f0..22c65c8 100644
+--- a/html-lab/images.html
++++ b/html-lab/images.html
+@@ -12,7 +12,9 @@
+     width="200"
+     height="260">
+     </a>
+-    <h2>Janna D. Kildo</h2>
++    <h1>Janna D. Kildo</h1>
++    <hr>
++      <h2>stay away</h2>
+ <h1></h1>
+ </body>
+ </html>
+\ No newline at end of file
+diff --git a/html-lab/schedule.html b/html-lab/schedule.html
+index f135e01..b880fcd 100644
+--- a/html-lab/schedule.html
++++ b/html-lab/schedule.html
+@@ -14,6 +14,51 @@
+             <th>Room</th>
+             <th>Instructor</th>
+         </tr>
++        <tr>
++            <td>Monday</td>
++            <td>9:00 AM - 10:00 AM</td>
++            <td>Math</td>
++            <td>101</td>
++            <td>Mr. Smith</td>
++        </tr>
++        <tr>
++            <td>Tuesday</td>
++            <td>11:00 AM - 12:00 PM</td>
++            <td>Science</td>
++            <td>205</td>
++            <td>Dr. Johnson</td>
++        </tr>
++        <tr>
++            <td>Wednesday</td>
++            <td>2:00 PM - 3:00 PM</td>
++            <td>History</td>
++            <td>301</td>
++            <td>Ms. Davis</td>
++        </tr>
++        <tr>
++            <td>Thursday</td>
++            <td>1:00 PM - 2:00 PM</td>
++            <td>English</td>
++            <td>102</td>
++            <td>Mr. Brown</td>
++        </tr>
++        <tr>
++            <td>Friday</td>
++            <td>10:00 AM - 11:00 AM</td>
++            <td>Art</td>
++            <td>203</td>
++            <td>Ms. Wilson</td>
++        </tr>
++        <tr>
++            <td>Saturday</td>
++            <td>3:00 PM - 4:00 PM</td>
++            <td>Physical Education</td>
++            <td>Gym</td>
++            <td>Coach Lee</td>
++        </tr>
++         <td colspan="6" style="text-align: center;">No classes on Sunday</td>
++         <td rowspan="6" style="text-align: center;"></td>
+     </table>
++    
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 33af20b93deffea3fef6ff6f3e72c83e98b1cb8f
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-09-26 02:06:49 +0000
+Commit:     kildojanna-source <kildojanna@gmail.com>
+CommitDate: 2026-09-26 02:06:49 +0000
+
+    up
+
+diff --git a/html-lab/registration.html b/html-lab/registration.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/html-lab/registration.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/html-lab/schedule.html b/html-lab/schedule.html
+new file mode 100644
+index 0000000..f135e01
+--- /dev/null
++++ b/html-lab/schedule.html
+@@ -0,0 +1,19 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <table>
++        <tr>
++            <th>Day</th>
++            <th>Time</th>
++            <th>Subject</th>
++            <th>Room</th>
++            <th>Instructor</th>
++        </tr>
++    </table>
++</body>
++</html>
+\ No newline at end of file
+
+commit 2df32f7479b1f3e02b8821a2d4835bb9ae6a80d4
+Author:     kildojanna <kildojanna@gmail.com>
+AuthorDate: 2026-09-22 09:22:47 +0800
+Commit:     kildojanna <kildojanna@gmail.com>
+CommitDate: 2026-09-22 09:22:47 +0800
+
+    update
+
+diff --git a/html-lab/contact.html b/html-lab/contact.html
+index e69de29..a5bc132 100644
+--- a/html-lab/contact.html
++++ b/html-lab/contact.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=0, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+diff --git a/html-lab/images.html b/html-lab/images.html
+index e69de29..aa695f0 100644
+--- a/html-lab/images.html
++++ b/html-lab/images.html
+@@ -0,0 +1,18 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <a href="lists.html">
++        <img src="images/JannaKildo.jpg"
++            alt="Profile photo"
++    width="200"
++    height="260">
++    </a>
++    <h2>Janna D. Kildo</h2>
++<h1></h1>
++</body>
++</html>
+\ No newline at end of file
+diff --git a/html-lab/index.html b/html-lab/index.html
+index cb34742..0be3abf 100644
+--- a/html-lab/index.html
++++ b/html-lab/index.html
+@@ -6,9 +6,7 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    <h1>================================</h1>
+     <h1>My Personal Page</h1>
+-    <h1>================================</h1>
+     <h2>Janna D Kildo</h2>
+     <hr>
+     <h1>About Me</h1>
+diff --git a/html-lab/links.html b/html-lab/links.html
+index 51be02e..60b0dd9 100644
+--- a/html-lab/links.html
++++ b/html-lab/links.html
+@@ -6,21 +6,25 @@
+     <title>Document</title>
+ </head>
+ <body>
+-    <h1>Links and Navigation
+-    <a href="index.html">Home</a>
+-    <a href="lists.html">About</a>
++        <h1>Links and Navigation</h1>
++    <nav>
++    <h2>
++    <a href="index.html">Home</a>|
++    <a href="lists.html">About</a>|
+     <a href="contact.html">Contact</a>
+-    </h1>
++    </h2></nav>
+     <h1>
+         Websites
++        
+     </h1>
+-    <h1>
+-    <ul>
++    <h2>
++
+         <li><a href="https://www.google.com">Google</a></li>
+         <li><a href="https://www.youtube.com">YouTube</a></li>
+         <li><a href="https://github.com/">Github</a></li>
+         <li><a href="https://www.uc-bcf.edu.ph/">University of The Cordilleras</a></li>
+-    </ul>
+-    </h1>
++    </h2>
++    <a href="#websites">Go to Websites</a>
++<h1 id="websites">Websites</h1>
+ </body>
+ </html>
+\ No newline at end of file
+
+commit 2dccd9af3e4d41f7e7344ff7837ca0aaba7c3527
+Author:     jerejanalmazan <228449614+jerejanalmazan-del@users.noreply.github.com>
+AuthorDate: 2026-09-19 09:54:43 +0800
+Commit:     jerejanalmazan <228449614+jerejanalmazan-del@users.noreply.github.com>
+CommitDate: 2026-09-19 09:54:43 +0800
+
+    update
+
+diff --git a/html-lab/images.html b/html-lab/images.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/html-lab/images/JannaKildo.jpg b/html-lab/images/JannaKildo.jpg
+new file mode 100644
+index 0000000..3cbd0e1
+Binary files /dev/null and b/html-lab/images/JannaKildo.jpg differ
+diff --git a/html-lab/links.html b/html-lab/links.html
+new file mode 100644
+index 0000000..51be02e
+--- /dev/null
++++ b/html-lab/links.html
+@@ -0,0 +1,26 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1>Links and Navigation
++    <a href="index.html">Home</a>
++    <a href="lists.html">About</a>
++    <a href="contact.html">Contact</a>
++    </h1>
++    <h1>
++        Websites
++    </h1>
++    <h1>
++    <ul>
++        <li><a href="https://www.google.com">Google</a></li>
++        <li><a href="https://www.youtube.com">YouTube</a></li>
++        <li><a href="https://github.com/">Github</a></li>
++        <li><a href="https://www.uc-bcf.edu.ph/">University of The Cordilleras</a></li>
++    </ul>
++    </h1>
++</body>
++</html>
+\ No newline at end of file
+
+commit f75af47e7042f954a3f64e0098ab6009d922a2c1
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-09-18 20:59:35 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-18 20:59:35 +0800
+
+    Delete project1.html
+
+diff --git a/project1.html b/project1.html
+deleted file mode 100644
+index d01f779..0000000
+--- a/project1.html
++++ /dev/null
+@@ -1,11 +0,0 @@
+-<!DOCTYPE html>
+-<html lang="en">
+-<head>
+-    <meta charset="UTF-8">
+-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+-    <title>Document</title>
+-</head>
+-<body>
+-    
+-</body>
+-</html>
+\ No newline at end of file
+
+commit c1db49cd0d9500ae8af4e93bbc33515ffad68b7d
+Author:     kildojanna-source <kildojanna@gmail.com>
+AuthorDate: 2026-09-18 20:59:21 +0800
+Commit:     GitHub <noreply@github.com>
+CommitDate: 2026-09-18 20:59:21 +0800
+
+    Delete demo.html
+
+diff --git a/demo.html b/demo.html
+deleted file mode 100644
+index e69de29..0000000
+
+commit d439035a3bb51df1500e10c460fce455a37a3223
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-17 09:51:31 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-17 09:51:31 +0800
+
+    updatee
+
+diff --git a/html-lab/formatting.html b/html-lab/formatting.html
+index 2c5cd90..7f9d768 100644
+--- a/html-lab/formatting.html
++++ b/html-lab/formatting.html
+@@ -6,6 +6,32 @@
+     <title>Document</title>
+ </head>
+ <body>
++    <p><b>This text is bold using &lt;b&gt;.</b></p>
+ 
++    <p><strong>This text is important using &lt;strong&gt;.</strong></p>
++
++    <p><i>This text is italic using &lt;i&gt;.</i></p>
++
++    <p><em>This text is emphasized using &lt;em&gt;.</em></p>
++
++    <p><u>This text is underlined using &lt;u&gt;.</u></p>
++
++    <p><mark>This text is highlighted using &lt;mark&gt;.</mark></p>
++
++    <p><small>This text is smaller using &lt;small&gt;.</small></p>
++
++    <p><del>This text is deleted using &lt;del&gt;.</del></p>
++
++    <p><ins>This text is inserted using &lt;ins&gt;.</ins></p>
++
++    <p>H<sub>2</sub>O uses the &lt;sub&gt; tag for subscript.</p>
++    
++    <p>E = mc<sup>2</sup> uses the &lt;sup&gt; tag for superscript.</p>
++
++    <p>
++        <strong>HTML</strong> stands for
++        <em>HyperText Markup Language</em>.
++    </p>
++    
+ </body>
+ </html>
+\ No newline at end of file
+diff --git a/html-lab/index.html b/html-lab/index.html
+index 68991a9..cb34742 100644
+--- a/html-lab/index.html
++++ b/html-lab/index.html
+@@ -15,10 +15,8 @@
+     <h2>I am a former accounting student from the University of Baguio, and now a student of the University of the Corddilleras taking the course BSIT-Web Tech</h2>
+     <h1>My Hobbies</h1>
+     <hr>
+-    <h2>1). Making clay art</h2>
+-    <h2>2). Spending Money</h2>
+-    <h2>3). Watch Anime</h2>
+-</body>
+-</body>
++    <h2>1. Making clay art</h2>
++    <h2>2. Spending Money</h2>
++    <h2>3. Watch Anime</h2>
+ </body>
+ </html>
+diff --git a/html-lab/lists.html b/html-lab/lists.html
+new file mode 100644
+index 0000000..b31ae1c
+--- /dev/null
++++ b/html-lab/lists.html
+@@ -0,0 +1,51 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++    <h1>Favorite Food</h1>
++    <ul>
++        <li>Mango</li>
++        <li>Cheescake</li>
++        <li>Matcha</li>
++        <li>Fries</li>
++        <li>Egg</li>
++    </ul>
++ 
++    <h1>Top 5 Programming Languages</h1>
++    <ol>
++        <li>Java Script</li>
++        <li>Python</li>
++        <li>Java</li>
++        <li>PHP</li>
++        <li>C#</li>
++    </ol>
++
++    <h1>Top 5 Programming Languages</h1>
++    <ul>
++        
++        <li>Computer Science</li>
++        <ul>
++        <li>Programming</li>
++        <ul>
++            <li>Java</li>
++            <li>Python</li>
++            <li>PHP</li>
++        </ul>
++        </ul>
++
++        <ul>
++            <li>Programming</li>
++            <ul>
++                <li>HTML</li>
++                <li>CSS</li>
++                <li>JavaScript</li>
++            </ul>
++            </ul>
++    </ul>
++</body>
++</html>
+\ No newline at end of file
+
+commit 634cc96151bebe8046f0b9303216458297a1a268
+Author:     M307 User <M307User@lab.uc-bcf.local>
+AuthorDate: 2026-09-15 10:04:28 +0800
+Commit:     M307 User <M307User@lab.uc-bcf.local>
+CommitDate: 2026-09-15 10:04:28 +0800
+
+    html
+
+diff --git a/.vscode/launch.json b/.vscode/launch.json
+new file mode 100644
+index 0000000..2ba986f
+--- /dev/null
++++ b/.vscode/launch.json
+@@ -0,0 +1,15 @@
++{
++    // Use IntelliSense to learn about possible attributes.
++    // Hover to view descriptions of existing attributes.
++    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
++    "version": "0.2.0",
++    "configurations": [
++        {
++            "type": "chrome",
++            "request": "launch",
++            "name": "Launch Chrome against localhost",
++            "url": "http://localhost:8080",
++            "webRoot": "${workspaceFolder}"
++        }
++    ]
++}
+\ No newline at end of file
+diff --git a/html-lab/about.html b/html-lab/about.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/html-lab/contact.html b/html-lab/contact.html
+new file mode 100644
+index 0000000..e69de29
+diff --git a/html-lab/formatting.html b/html-lab/formatting.html
+new file mode 100644
+index 0000000..2c5cd90
+--- /dev/null
++++ b/html-lab/formatting.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++
++</body>
++</html>
+\ No newline at end of file
+diff --git a/html-lab/index.html b/html-lab/index.html
+new file mode 100644
+index 0000000..68991a9
+--- /dev/null
++++ b/html-lab/index.html
+@@ -0,0 +1,24 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1>================================</h1>
++    <h1>My Personal Page</h1>
++    <h1>================================</h1>
++    <h2>Janna D Kildo</h2>
++    <hr>
++    <h1>About Me</h1>
++    <h2>I am a former accounting student from the University of Baguio, and now a student of the University of the Corddilleras taking the course BSIT-Web Tech</h2>
++    <h1>My Hobbies</h1>
++    <hr>
++    <h2>1). Making clay art</h2>
++    <h2>2). Spending Money</h2>
++    <h2>3). Watch Anime</h2>
++</body>
++</body>
++</body>
++</html>
+
+commit 012473d16c66c476463ca375cf81a2925112ca03
+Author:     kildojanna <kildojanna@gmail.com>
+AuthorDate: 2026-09-07 20:54:57 +0800
+Commit:     kildojanna <kildojanna@gmail.com>
+CommitDate: 2026-09-07 20:54:57 +0800
+
+    added second file
+
+diff --git a/project1.html b/project1.html
+new file mode 100644
+index 0000000..d01f779
+--- /dev/null
++++ b/project1.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    
++</body>
++</html>
+\ No newline at end of file
+
+commit 4b6ce3ee7a3aa3747d9aeed9b25c8bd6739c60bf
+Author:     kildojanna <kildojanna@gmail.com>
+AuthorDate: 2026-09-07 20:42:08 +0800
+Commit:     kildojanna <kildojanna@gmail.com>
+CommitDate: 2026-09-07 20:42:08 +0800
+
+    added html file
+
+diff --git a/demo.html b/demo.html
+new file mode 100644
+index 0000000..e69de29

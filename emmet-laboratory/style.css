@@ -1,0 +1,16 @@
+body {
+    background-color: #f8f8f8;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(255, 130, 186); font-size: 22px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+h2 {
+    color: rgb(255, 188, 207); font-size: 18px;
+}
