@@ -1,0 +1,57 @@
+.lab1 {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.lab1 p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.lab2 {
+    font-family: Arial, sans-serif;
+}
+
+.lab2 h1 {
+    color: navy;
+}
+
+.lab2 #page-title {
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.lab2 .card {
+    background-color: #eeeeee;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #cccccc;
+}
+
+.card p {
+    color: #444444;
+}
+
+.lab .special {
+    color: #b22222;
+}
+
+.lab2 h2,
+.lab2 h3 {
+    color: #17365d;
+}
+
+.lab3 p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.lab3 ul {
+    line-height: 1.8;
+}
+
+.lab3 a {
+    color: #17365d;
+    text-decoration: underline;
+}
