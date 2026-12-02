@@ -29,17 +29,36 @@
     border: 1px solid #cccccc;
 }
 
-.card p {
+.lab2 .card p {
     color: #444444;
 }
 
-.lab .special {
+.lab2 .special {
     color: #b22222;
 }
 
 .lab2 h2,
 .lab2 h3 {
     color: #17365d;
+}
+
+.lab3 {
+    background-color: #f4f4f4;
+    font-family: Arila, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 25px;
+}
+
+.lab3 h1 {
+    font-size: 32px;
+    color: #17365d;
+    text-align: center;
+}
+
+.lab3 h2 {
+    font-size: 22px;
+    color: #2f5d50;
 }
 
 .lab3 p {
@@ -53,5 +72,9 @@
 
 .lab3 a {
     color: #17365d;
+    text-decoration: none;
+}
+
+.lab3 a:hover {
     text-decoration: underline;
 }
