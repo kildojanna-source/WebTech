@@ -78,3 +78,80 @@
 .lab3 a:hover {
     text-decoration: underline;
 }
+
+.lab4,
+.lab4 * {
+    box-sizing: border-box;
+}
+
+.lab4 {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin: 0;
+}
+
+.lab4 h1 {
+    text-align: center;
+    color: #17365d;
+}
+
+.lab4 .card {
+    width: 280px;
+    height: 190px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.lab4 .card h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.lab4 .card p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+.lab5 {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.lab5 h1 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 30px;
+}
+
+.lab5 .card-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.lab5 .card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.lab5 .card a {
+    color: #145da0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lab5 .card a:hover {
+    text-decoration: underline;
+}
