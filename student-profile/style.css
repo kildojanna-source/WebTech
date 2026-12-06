@@ -1,0 +1,72 @@
+.page1,
+.page1 {
+    box-sizing: border-box;
+}
+
+.page1 {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+
+}
+.page1 h1 {
+    text-align: center;
+    color: #524551;
+    margin-bottom:25px;
+}
+
+.page1 .intro h2 {
+    text-align: center;
+    color: #2f5d50;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.page1 .welcome_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 700px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+
+.page1 .welcome_card > div:first-child {
+    flex: 5 5 100px;
+    width: 100%;
+    padding: clamp(10px, 5%, 20px);
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.page1 .about {
+    flex: 1 1 220px;
+    max-width: 700px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.page1 .projects {
+    flex: 1 1 220px;
+    max-width: 700px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.page1 .contact {
+    flex: 1 1 220px;
+    max-width: 700px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
