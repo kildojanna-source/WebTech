@@ -134,10 +134,6 @@ section h2 {
     margin-bottom: 0;
 }
 
-/* ==============================
-   Contact form
-   ============================== */
-
 form {
     max-width: 650px;
 }
@@ -193,10 +189,6 @@ button:hover {
     margin-top: 15px;
 }
 
-/* ==============================
-   Footer
-   ============================== */
-
 footer {
     background-color: #102943;
     color: white;
@@ -208,9 +200,6 @@ footer p {
     margin: 0;
 }
 
-/* ==============================
-   Responsive design
-   ============================== */
 
 @media (max-width: 600px) {
     .card-container {
